@@ -109,8 +109,12 @@ El componente se muestra en la página del registro de Engagement y presenta:
 **Supuestos:**
 - "2 días hábiles" se implementó como `TODAY() + 2` mediante un recurso Formula en el Flow (sin IDs ni fechas hardcodeadas).
 
-**Screenshot:**  
-![Flow disparado y tarea creada](screenshots/07_flow.png)
+
+**Screenshot del diagrama del Flow:**  
+![Diagrama del Flow](screenshots/07_flow_diagram.png)
+
+**Screenshot del Flow disparado y tarea creada:**  
+![Tarea Prepare Proposal creada](screenshots/07_flow.png)
 
 ---
 
